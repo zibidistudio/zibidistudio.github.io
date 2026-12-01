@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zibidi Studio — Indie Game Studio</title>
-<meta name="description" content="Zibidi Studio is an indie game studio making bright, fun games: Scrap Runner and Tixly Rush.">
+<meta name="description" content="Zibidi Studio is an indie game studio making bright, fun games: Scrap Runner, Tixly Rush and Tree Spirit.">
 <meta name="theme-color" content="#000000">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Zibidi Studio">
-<meta property="og:description" content="Small studio. Big fun. Makers of Scrap Runner and Tixly Rush.">
+<meta property="og:description" content="Small studio. Big fun. Makers of Scrap Runner, Tixly Rush and Tree Spirit.">
 <meta property="og:image" content="https://zibidistudio.github.io/assets/img/logo-512.png">
 <meta property="og:url" content="https://zibidistudio.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -125,6 +125,21 @@
   .scrap{--accent:var(--scrap);--glow:rgba(242,154,46,.55)}
   .tixly{--accent:var(--tixly);--glow:rgba(61,123,255,.6)}
 
+  .tree{--accent:#7CC456;--glow:rgba(124,196,86,.45)}
+  .tree-head{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end;margin-bottom:56px}
+  .tree-head .game-info h3{margin-bottom:0}
+  .screen{border-radius:24px;overflow:hidden;background:#1b1b19;box-shadow:0 0 0 1.5px rgba(244,245,239,.18),0 50px 100px -40px var(--glow)}
+  .screen .bar{display:flex;gap:7px;align-items:center;padding:12px 16px;background:#151513}
+  .screen .bar i{width:11px;height:11px;border-radius:50%;background:rgba(244,245,239,.2)}
+  .screen .bar span{margin-left:12px;font-size:12px;color:var(--muted)}
+  .screen video{width:100%;aspect-ratio:16/9;object-fit:cover;background:#111}
+  .shots{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:16px}
+  .shots figure{margin:0;border-radius:18px;overflow:hidden;position:relative;aspect-ratio:16/10;background:#111}
+  .shots img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+  .shots figure:hover img{transform:scale(1.05)}
+  .shots figcaption{position:absolute;left:12px;bottom:12px;padding:5px 11px;border-radius:99px;background:rgba(0,0,0,.65);backdrop-filter:blur(6px);font-size:13px;font-weight:500}
+  .tree-foot{display:grid;grid-template-columns:1fr auto;margin-top:56px;gap:40px;align-items:end}
+  .tree-foot .feats{margin:0;max-width:none}
   /* clip strip */
   .strip{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:72px}
   .strip figure{margin:0;border-radius:22px;overflow:hidden;position:relative;aspect-ratio:9/14;background:#111}
@@ -176,6 +191,8 @@
     .game.flip .phone-col{order:0}
     .phone-col{justify-content:center}
     .strip{grid-template-columns:repeat(2,1fr)}
+    .tree-head,.tree-foot{grid-template-columns:1fr;gap:28px}
+    .shots{grid-template-columns:repeat(2,1fr)}
     .studio .wrap,.contact-card{grid-template-columns:1fr}
     .badge{max-width:380px}
   }
@@ -234,8 +251,8 @@
 
   <div class="marquee" aria-hidden="true">
     <div class="track">
-      <span>Scrap Runner</span><span>Tixly Rush</span><span>Made with love</span><span>Zibidi Studio</span>
-      <span>Scrap Runner</span><span>Tixly Rush</span><span>Made with love</span><span>Zibidi Studio</span>
+      <span>Scrap Runner</span><span>Tixly Rush</span><span>Tree Spirit</span><span>Made with love</span><span>Zibidi Studio</span>
+      <span>Scrap Runner</span><span>Tixly Rush</span><span>Tree Spirit</span><span>Made with love</span><span>Zibidi Studio</span>
     </div>
   </div>
 
@@ -243,7 +260,7 @@
     <div class="wrap">
       <div class="section-head reveal">
         <h2>Our<br>Games</h2>
-        <p>Two very different games, one shared rule: every second should feel good. Here's what we've been building.</p>
+        <p>Three very different games, one shared rule: every second should feel good. Here's what we've been building.</p>
       </div>
     </div>
 
@@ -333,6 +350,46 @@
         </div>
       </div>
     </article>
+    <!-- TREE SPIRIT -->
+    <article class="game tree" id="tree-spirit">
+      <div class="wrap">
+        <div class="tree-head">
+          <div class="game-info reveal">
+            <span class="num">03 — COZY IDLE</span>
+            <h3>Tree<br>Spirit</h3>
+          </div>
+          <div class="game-info reveal">
+            <div class="tags"><span class="tag">Cozy</span><span class="tag">Idle / Incremental</span><span class="tag">Isometric</span><span class="tag">Web</span></div>
+            <p class="desc">Start with a single seed on grey, barren land and grow it into a living forest. Every tree you plant turns the ground around it green, the forest spreads outward and animals start moving in. It's not about bigger numbers, it's about healing the world.</p>
+          </div>
+        </div>
+        <div class="screen reveal">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Tree Spirit</span></div>
+          <video src="assets/video/tree-spirit.mp4" poster="assets/img/tree-spirit.webp" muted loop playsinline preload="metadata" aria-label="Tree Spirit gameplay"></video>
+        </div>
+        <div class="shots">
+          <figure class="reveal"><img src="assets/img/tree-summer.webp" alt="A green summer forest in Tree Spirit" loading="lazy"><figcaption>Summer</figcaption></figure>
+          <figure class="reveal"><img src="assets/img/tree-autumn.webp" alt="The forest in autumn colors" loading="lazy"><figcaption>Autumn</figcaption></figure>
+          <figure class="reveal"><img src="assets/img/tree-night.webp" alt="The forest on a moonlit night" loading="lazy"><figcaption>Moonlit nights</figcaption></figure>
+          <figure class="reveal"><img src="assets/img/tree-event.webp" alt="A caterpillar invasion event" loading="lazy"><figcaption>Forest events</figcaption></figure>
+        </div>
+        <div class="tree-foot">
+          <ul class="feats reveal">
+            <li>Placement matters: oaks boost neighbors, willows love water</li>
+            <li>Attract 20+ animals, from rabbits to owls and white stags</li>
+            <li>Seasons, day &amp; night cycles and moonlit magic</li>
+            <li>Awaken mythical legends: Tepegöz, Asena, Şahmeran, Zümrüdüanka</li>
+            <li>Droughts, caterpillars, lumberjacks &amp; lightning events</li>
+            <li>Leave a Seed to prestige and unlock the frozen Tundra</li>
+          </ul>
+          <div class="stores reveal">
+            <a class="store playgama" href="https://playgama.ai/play/yu7mdaalgyh4my" target="_blank" rel="noopener" data-store="tree-playgama" aria-label="Play Tree Spirit on Playgama">
+                <img class="ico" src="assets/img/playgama.png" alt="" width="28" height="28">
+                <span><small>Play now on</small><b>Playgama</b></span></a>
+          </div>
+        </div>
+      </div>
+    </article>
   </section>
 
   <section class="studio" id="studio">
@@ -342,7 +399,7 @@
         <h2 style="margin-top:16px">Always on<br>the lookout</h2>
         <p>Like our meerkat, we're small, curious and always scanning the horizon for the next fun idea. Zibidi Studio is an independent studio crafting games with clean controls, juicy feedback and that one-more-level feeling.</p>
         <div class="stats">
-          <div><b>2</b><span>Games</span></div>
+          <div><b>3</b><span>Games</span></div>
           <div><b>300+</b><span>Levels built</span></div>
           <div><b>100%</b><span>Indie</span></div>
         </div>
