@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zibidi Studio — Indie Game Studio</title>
-<meta name="description" content="Zibidi Studio is an indie game studio making bright, fun games: Scrap Runner, Tixly Rush and Tree Spirit.">
+<meta name="description" content="Zibidi Studio is an indie game studio making bright, fun games: Scrap Runner, Tixly Rush, Tree Spirit and Road Rush.">
 <meta name="theme-color" content="#000000">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Zibidi Studio">
-<meta property="og:description" content="Small studio. Big fun. Makers of Scrap Runner, Tixly Rush and Tree Spirit.">
+<meta property="og:description" content="Small studio. Big fun. Makers of Scrap Runner, Tixly Rush, Tree Spirit and Road Rush.">
 <meta property="og:image" content="https://zibidistudio.github.io/assets/img/logo-512.png">
 <meta property="og:url" content="https://zibidistudio.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -126,6 +126,7 @@
   .tixly{--accent:var(--tixly);--glow:rgba(61,123,255,.6)}
 
   .tree{--accent:#7CC456;--glow:rgba(124,196,86,.45)}
+  .road{--accent:#FFC61A;--glow:rgba(255,198,26,.4)}
   .tree-head{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end;margin-bottom:56px}
   .tree-head .game-info h3{margin-bottom:0}
   .screen{border-radius:24px;overflow:hidden;background:#1b1b19;box-shadow:0 0 0 1.5px rgba(244,245,239,.18),0 50px 100px -40px var(--glow)}
@@ -138,6 +139,10 @@
   .shots img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
   .shots figure:hover img{transform:scale(1.05)}
   .shots figcaption{position:absolute;left:12px;bottom:12px;padding:5px 11px;border-radius:99px;background:rgba(0,0,0,.65);backdrop-filter:blur(6px);font-size:13px;font-weight:500}
+  .road .shots figure{aspect-ratio:16/9}
+  .road .shots figure:first-child{grid-area:span 2/span 2;aspect-ratio:auto}
+  .road .shots figure:first-child img{position:absolute;inset:0}
+  .road .shots figure:nth-child(n+6){grid-column:span 2}
   .tree-foot{display:grid;grid-template-columns:1fr auto;margin-top:56px;gap:40px;align-items:end}
   .tree-foot .feats{margin:0;max-width:none}
   /* clip strip */
@@ -193,6 +198,8 @@
     .strip{grid-template-columns:repeat(2,1fr)}
     .tree-head,.tree-foot{grid-template-columns:1fr;gap:28px}
     .shots{grid-template-columns:repeat(2,1fr)}
+    .road .shots figure:first-child{grid-area:auto/span 2;aspect-ratio:16/9}
+    .road .shots figure:nth-child(n+6){grid-column:auto}
     .studio .wrap,.contact-card{grid-template-columns:1fr}
     .badge{max-width:380px}
   }
@@ -251,8 +258,8 @@
 
   <div class="marquee" aria-hidden="true">
     <div class="track">
-      <span>Scrap Runner</span><span>Tixly Rush</span><span>Tree Spirit</span><span>Made with love</span><span>Zibidi Studio</span>
-      <span>Scrap Runner</span><span>Tixly Rush</span><span>Tree Spirit</span><span>Made with love</span><span>Zibidi Studio</span>
+      <span>Scrap Runner</span><span>Tixly Rush</span><span>Tree Spirit</span><span>Road Rush</span><span>Made with love</span><span>Zibidi Studio</span>
+      <span>Scrap Runner</span><span>Tixly Rush</span><span>Tree Spirit</span><span>Road Rush</span><span>Made with love</span><span>Zibidi Studio</span>
     </div>
   </div>
 
@@ -260,7 +267,7 @@
     <div class="wrap">
       <div class="section-head reveal">
         <h2>Our<br>Games</h2>
-        <p>Three very different games, one shared rule: every second should feel good. Here's what we've been building.</p>
+        <p>Four very different games, one shared rule: every second should feel good. Here's what we've been building.</p>
       </div>
     </div>
 
@@ -390,6 +397,49 @@
         </div>
       </div>
     </article>
+    <!-- ROAD RUSH -->
+    <article class="game road" id="road-rush">
+      <div class="wrap">
+        <div class="tree-head">
+          <div class="game-info reveal">
+            <span class="num">04 — ARCADE RACER</span>
+            <h3>Road<br>Rush</h3>
+          </div>
+          <div class="game-info reveal">
+            <div class="tags"><span class="tag">Arcade</span><span class="tag">Endless racing</span><span class="tag">Survival</span><span class="tag">Low-poly</span><span class="tag">Web</span></div>
+            <p class="desc">Don't look back, just hit the gas! The road behind you is crumbling piece by piece. Drift through tight corners, shake off the police, dodge helicopter missiles and tank fire, and see how far you can get.</p>
+          </div>
+        </div>
+        <div class="screen reveal">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Road Rush</span></div>
+          <video src="assets/video/road-rush.mp4" poster="assets/img/road-cover.webp" muted loop playsinline preload="metadata" aria-label="Road Rush trailer"></video>
+        </div>
+        <div class="shots">
+          <figure class="reveal"><img src="assets/img/road-collapse.webp" alt="The road breaking apart behind a red car" loading="lazy"><figcaption>The road collapses</figcaption></figure>
+          <figure class="reveal"><img src="assets/img/road-drift.webp" alt="Drifting through the autumn forest" loading="lazy"><figcaption>Forest drift</figcaption></figure>
+          <figure class="reveal"><img src="assets/img/road-police.webp" alt="Police cars chasing through the suburbs" loading="lazy"><figcaption>Police pursuit</figcaption></figure>
+          <figure class="reveal"><img src="assets/img/road-helicopter.webp" alt="A helicopter spotlight hunting the car in the city" loading="lazy"><figcaption>City helicopter</figcaption></figure>
+          <figure class="reveal"><img src="assets/img/road-tank.webp" alt="A tank firing on the military base road" loading="lazy"><figcaption>Tank attack</figcaption></figure>
+          <figure class="reveal"><img src="assets/img/road-garage.webp" alt="The garage showing the Buggy and its stats" loading="lazy"><figcaption>Garage</figcaption></figure>
+          <figure class="reveal"><img src="assets/img/road-shop.webp" alt="The shop with paints, stickers and lights" loading="lazy"><figcaption>Custom shop</figcaption></figure>
+        </div>
+        <div class="tree-foot">
+          <ul class="feats reveal">
+            <li>Roads that shatter and collapse in real time</li>
+            <li>Endless track with new roads and corners every run</li>
+            <li>8 cars, from sports cars to armored vehicles</li>
+            <li>Custom paint, rims, lights, stickers &amp; race numbers</li>
+            <li>Forest, suburbs, city &amp; military base</li>
+            <li>Drift rewards, nitro, shields &amp; daily bonuses</li>
+          </ul>
+          <div class="stores reveal">
+            <a class="store playgama" href="https://playgama.com/sandbox/game/ym2xwwuvj5vaiz" target="_blank" rel="noopener" data-store="road-playgama" aria-label="Play Road Rush on Playgama">
+                <img class="ico" src="assets/img/playgama.png" alt="" width="28" height="28">
+                <span><small>Play now on</small><b>Playgama</b></span></a>
+          </div>
+        </div>
+      </div>
+    </article>
   </section>
 
   <section class="studio" id="studio">
@@ -399,7 +449,7 @@
         <h2 style="margin-top:16px">Always on<br>the lookout</h2>
         <p>Like our meerkat, we're small, curious and always scanning the horizon for the next fun idea. Zibidi Studio is an independent studio crafting games with clean controls, juicy feedback and that one-more-level feeling.</p>
         <div class="stats">
-          <div><b>3</b><span>Games</span></div>
+          <div><b>4</b><span>Games</span></div>
           <div><b>300+</b><span>Levels built</span></div>
           <div><b>100%</b><span>Indie</span></div>
         </div>
