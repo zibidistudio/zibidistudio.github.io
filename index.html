@@ -140,9 +140,6 @@
   .shots figure:hover img{transform:scale(1.05)}
   .shots figcaption{position:absolute;left:12px;bottom:12px;padding:5px 11px;border-radius:99px;background:rgba(0,0,0,.65);backdrop-filter:blur(6px);font-size:13px;font-weight:500}
   .road .shots figure{aspect-ratio:16/9}
-  .road .shots figure:first-child{grid-area:span 2/span 2;aspect-ratio:auto}
-  .road .shots figure:first-child img{position:absolute;inset:0}
-  .road .shots figure:nth-child(n+6){grid-column:span 2}
   .tree-foot{display:grid;grid-template-columns:1fr auto;margin-top:56px;gap:40px;align-items:end}
   .tree-foot .feats{margin:0;max-width:none}
   /* clip strip */
@@ -198,8 +195,6 @@
     .strip{grid-template-columns:repeat(2,1fr)}
     .tree-head,.tree-foot{grid-template-columns:1fr;gap:28px}
     .shots{grid-template-columns:repeat(2,1fr)}
-    .road .shots figure:first-child{grid-area:auto/span 2;aspect-ratio:16/9}
-    .road .shots figure:nth-child(n+6){grid-column:auto}
     .studio .wrap,.contact-card{grid-template-columns:1fr}
     .badge{max-width:380px}
   }
@@ -415,12 +410,9 @@
           <video src="assets/video/road-rush.mp4" poster="assets/img/road-cover.webp" muted loop playsinline preload="metadata" aria-label="Road Rush trailer"></video>
         </div>
         <div class="shots">
-          <figure class="reveal"><img src="assets/img/road-collapse.webp" alt="The road breaking apart behind a red car" loading="lazy"><figcaption>The road collapses</figcaption></figure>
-          <figure class="reveal"><img src="assets/img/road-drift.webp" alt="Drifting through the autumn forest" loading="lazy"><figcaption>Forest drift</figcaption></figure>
           <figure class="reveal"><img src="assets/img/road-police.webp" alt="Police cars chasing through the suburbs" loading="lazy"><figcaption>Police pursuit</figcaption></figure>
           <figure class="reveal"><img src="assets/img/road-helicopter.webp" alt="A helicopter spotlight hunting the car in the city" loading="lazy"><figcaption>City helicopter</figcaption></figure>
           <figure class="reveal"><img src="assets/img/road-tank.webp" alt="A tank firing on the military base road" loading="lazy"><figcaption>Tank attack</figcaption></figure>
-          <figure class="reveal"><img src="assets/img/road-garage.webp" alt="The garage showing the Buggy and its stats" loading="lazy"><figcaption>Garage</figcaption></figure>
           <figure class="reveal"><img src="assets/img/road-shop.webp" alt="The shop with paints, stickers and lights" loading="lazy"><figcaption>Custom shop</figcaption></figure>
         </div>
         <div class="tree-foot">
